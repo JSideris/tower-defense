@@ -1,0 +1,26 @@
+{
+  "name": "crownwatch",
+  "version": "1.0.0",
+  "description": "A medieval tower defense game powered by Gearbox2D",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "dothtml": "^6.9.1",
+    "gearbox2d": "1.0.0",
+    "pixi.js": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "type": "module",
+  "private": true
+}
